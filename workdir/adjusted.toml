@@ -1,4 +1,4 @@
-### Configuration created for ruff==0.17.6
+### Configuration created for ruff==0.17.7
 
 # A list of builtins to treat as defined references, in addition to the
 # system builtins.
@@ -637,9 +637,9 @@ unfixable = []
 ]
 "tests/*" = [
     "SLF001",   # Private member accessed: `{access}`
-    "FBT001",   # Boolean-typed positional argument in function definition
-    "PLR0913",  # Too many arguments in function definition ({c_args} > {max_args})
-    "PLR0917",  # Too many positional arguments ({c_pos} > {max_pos})
+    "FBT001",   # Boolean-annotated positional parameter in function definition
+    "PLR0913",  # Too many parameters in function definition ({c_args} > {max_args})
+    "PLR0917",  # Too many positional parameters ({c_pos} > {max_pos})
     "RUF018",   # Avoid assignment expressions in `assert` statements
 ]
 "tests/**/test_*" = [
@@ -720,7 +720,7 @@ extend-allowed-calls = []
 
 [lint.flake8-bugbear]
 # Additional callable functions to consider "immutable" when evaluating, e.g., the
-# function-call-in-default-argument rule (B008) or function-call-in-dataclass-defaults
+# function-call-in-parameter-default rule (B008) or function-call-in-dataclass-field-default
 # rule (RUF009).
 # Expects to receive a list of fully-qualified names (e.g., fastapi.Query, rather than
 # Query).

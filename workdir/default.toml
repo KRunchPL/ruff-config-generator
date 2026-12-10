@@ -1,4 +1,4 @@
-### Configuration created for ruff==0.17.6
+### Configuration created for ruff==0.17.7
 
 # A list of builtins to treat as defined references, in addition to the
 # system builtins.
@@ -683,7 +683,7 @@ extend-allowed-calls = []
 
 [lint.flake8-bugbear]
 # Additional callable functions to consider "immutable" when evaluating, e.g., the
-# function-call-in-default-argument rule (B008) or function-call-in-dataclass-defaults
+# function-call-in-parameter-default rule (B008) or function-call-in-dataclass-field-default
 # rule (RUF009).
 # Expects to receive a list of fully-qualified names (e.g., fastapi.Query, rather than
 # Query).
